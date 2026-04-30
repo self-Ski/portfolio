@@ -13,6 +13,7 @@ interface WorkItem {
   views?: string;
   thumbnail: string;
   videoUrl?: string;
+  vertical?: boolean;
 }
 
 const categories: Category[] = [
@@ -25,11 +26,28 @@ const categories: Category[] = [
 
 const works: WorkItem[] = [
   {
+    title: "Al Marssa Restaurant Ad",
+    category: "Brand Work",
+    context: "Restaurant advertising spot for Al Marssa, produced under KSTM.",
+    thumbnail: "/thumbnails/al-marssa.jpg",
+    videoUrl: "https://www.youtube.com/embed/vK85P3rGbMA?modestbranding=1&rel=0&controls=1&showinfo=0",
+    vertical: true,
+  },
+  {
+    title: "Jumia Motion Graphics",
+    category: "Motion Graphics & 3D",
+    context: "Motion graphics showcase shared on LinkedIn.",
+    thumbnail: "/thumbnails/linkedin-motion.jpg",
+    videoUrl: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7434972409256009729?compact=1",
+  },
+  {
     title: "Garmin Qatar Campaign Reel",
     category: "Brand Work",
     context: "Edited for Garmin Qatar's official Instagram. Selected for paid Meta ad rotation.",
     views: "5.1M views",
     thumbnail: "/thumbnails/garmin.jpg",
+    videoUrl: "https://www.youtube.com/embed/ayTs9GSkH0U?modestbranding=1&rel=0&controls=1&showinfo=0",
+    vertical: true,
   },
   {
     title: "Mayfair Brand Video",
@@ -47,8 +65,11 @@ const works: WorkItem[] = [
   {
     title: "Carvertical Ad Spot",
     category: "Brand Work",
-    context: "Short-form ad creative for Carvertical. Optimized for social conversion.",
+    context: "Short-form ad for Carvertical. Nearly 1M organic views.",
+    views: "~1M views",
     thumbnail: "/thumbnails/carvertical.jpg",
+    videoUrl: "https://www.instagram.com/reel/DKKD5zWImeO/embed",
+    vertical: true,
   },
   {
     title: "AI Lifestyle Concept",
@@ -75,18 +96,31 @@ const works: WorkItem[] = [
     context: "Peak reel reaching 5M+ views. Shot, edited, and published independently.",
     views: "5M+ views",
     thumbnail: "/thumbnails/whipski-viral.jpg",
+    videoUrl: "https://www.instagram.com/reel/DGAu4AGNfmX/embed",
+    vertical: true,
   },
   {
-    title: "3D Logo Animation",
-    category: "Motion Graphics & 3D",
-    context: "3D logo reveal built in DaVinci Resolve Fusion. Used across brand deliverables.",
-    thumbnail: "/thumbnails/3d-logo.jpg",
+    title: "WhipSkiMaroc Short",
+    category: "WhipSkiMaroc",
+    context: "Original short-form content for WhipSkiMaroc channel.",
+    views: "2.3M+ views",
+    thumbnail: "/thumbnails/whipski-short.jpg",
+    videoUrl: "https://www.youtube.com/embed/fHfJXEMEej8?modestbranding=1&rel=0&controls=1&showinfo=0",
+    vertical: true,
   },
   {
-    title: "Motion Graphics Pack",
+    title: "LinkedIn Motion Reel 2",
     category: "Motion Graphics & 3D",
-    context: "Custom motion graphics and lower thirds. Built in Fusion for reusable deployment.",
-    thumbnail: "/thumbnails/motion-pack.jpg",
+    context: "Motion graphics showcase shared on LinkedIn.",
+    thumbnail: "/thumbnails/linkedin-motion-2.jpg",
+    videoUrl: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7412511103051759616?compact=1",
+  },
+  {
+    title: "LinkedIn Motion Reel 3",
+    category: "Motion Graphics & 3D",
+    context: "Motion graphics showcase shared on LinkedIn.",
+    thumbnail: "/thumbnails/linkedin-motion-3.jpg",
+    videoUrl: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7373839948182917120?compact=1",
   },
 ];
 
@@ -123,10 +157,14 @@ export default function Work() {
           </div>
         </FadeIn>
 
+        <p className="mt-8 text-center text-sm text-muted/60 italic">
+          Some videos lack background music per client&apos;s request.
+        </p>
+
         {/* Grid */}
-        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 auto-rows-[minmax(180px,auto)] [grid-auto-flow:dense]">
           <AnimatePresence mode="popLayout">
-            {filtered.map((item) => (
+            {filtered.map((item, index) => (
               <motion.div
                 key={item.title}
                 layout
@@ -134,21 +172,35 @@ export default function Work() {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
                 transition={{ duration: 0.35 }}
-                className="group bg-card rounded-md overflow-hidden border border-border hover:border-white/20 transition-all duration-300 hover:scale-[1.02]"
+                className={`group bg-card rounded-md overflow-hidden border border-border hover:border-white/20 transition-all duration-300 hover:scale-[1.02] flex flex-col ${item.vertical ? "row-span-2" : ""}`}
               >
-                {/* Thumbnail placeholder */}
-                <div className="relative aspect-video bg-gradient-to-br from-white/5 to-white/[0.02] overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white/20 transition-colors duration-300">
-                      <svg
-                        className="w-5 h-5 text-white/70 ml-0.5"
-                        fill="currentColor"
-                        viewBox="0 0 24 24"
-                      >
-                        <path d="M8 5v14l11-7z" />
-                      </svg>
+                {/* Thumbnail / Embed */}
+                <div className={`relative ${item.vertical ? "flex-1 min-h-0" : "aspect-video"} bg-gradient-to-br from-white/5 to-white/[0.02] overflow-hidden`}>
+                  {item.videoUrl ? (
+                    <iframe
+                      src={item.videoUrl}
+                      className={`absolute border-0 ${
+                        item.videoUrl.includes("instagram.com")
+                          ? "w-full h-[180%] -top-[12%] left-0"
+                          : "inset-0 w-full h-full"
+                      }`}
+                      allowFullScreen
+                      title={item.title}
+                      scrolling="no"
+                    />
+                  ) : (
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <div className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white/20 transition-colors duration-300">
+                        <svg
+                          className="w-5 h-5 text-white/70 ml-0.5"
+                          fill="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path d="M8 5v14l11-7z" />
+                        </svg>
+                      </div>
                     </div>
-                  </div>
+                  )}
                   {item.views && (
                     <div className="absolute bottom-3 right-3 px-2 py-1 bg-black/70 rounded text-xs text-white/80 backdrop-blur-sm">
                       {item.views}
