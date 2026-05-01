@@ -52,7 +52,7 @@ const works: WorkItem[] = [
   {
     title: "Al Marssa Restaurant Ad",
     categories: ["Brand Work"],
-    context: "Shot and edited for KSTM agency. Restaurant ad for Al Marssa.",
+    context: "Edited and color graded for KSTM agency. Restaurant ad for Al Marssa.",
     thumbnail: "/thumbnails/al-marssa.jpg",
     videoUrl: "https://www.youtube.com/embed/vK85P3rGbMA?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
@@ -66,9 +66,9 @@ const works: WorkItem[] = [
     vertical: true,
   },
   {
-    title: "Jumia Motion Graphics",
+    title: "Jumia 3D Motion Graphics",
     categories: ["Motion Graphics & 3D"],
-    context: "Product animation for Jumia. Built in Fusion.",
+    context: "3D UI animations for Jumia. Built in Fusion.",
     thumbnail: "/thumbnails/Jumia.jpg",
     videoUrl: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7434972409256009729?compact=1",
   },

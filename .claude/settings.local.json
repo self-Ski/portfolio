@@ -7,7 +7,15 @@
       "Bash(mv /c/Users/Ultrapc/Documents/editor_portfolio/PROJECT_BRIEF.md /c/Users/Ultrapc/Documents/PROJECT_BRIEF_TEMP.md)",
       "Bash(npm install:*)",
       "Bash(npx next:*)",
-      "Bash(npx tsc:*)"
+      "Bash(npx tsc:*)",
+      "Bash(ls:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(for f:*)",
+      "Bash(do test:*)",
+      "Bash(echo \"EXISTS: $f\")",
+      "Bash(echo \"MISSING: $f\")",
+      "Bash(done)"
     ]
   }
 }

@@ -37,17 +37,17 @@ export default function Contact() {
         </FadeIn>
 
         <FadeIn delay={0.2}>
-          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4">
             {contactLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
                 target={link.href.startsWith("http") ? "_blank" : undefined}
                 rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                className="flex items-center justify-between p-6 rounded-2xl bg-card border border-border hover:bg-card-hover transition-colors duration-300"
+                className="flex flex-col items-center gap-1.5 p-6 rounded-2xl bg-card border border-border hover:bg-card-hover transition-colors duration-300 text-center"
               >
-                <span className="text-sm font-semibold text-muted">{link.label}</span>
-                <span className="text-[15px] font-medium text-foreground">
+                <span className="text-xs font-semibold uppercase tracking-wider text-muted">{link.label}</span>
+                <span className="text-sm font-medium text-foreground truncate w-full">
                   {link.value}
                 </span>
               </a>
