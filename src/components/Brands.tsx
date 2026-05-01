@@ -23,7 +23,7 @@ const brands = [
   {
     name: "SkillCapped",
     shortName: "SKILLCAPPED",
-    description: "Valorant coaching channel, 500K+ subscribers. Wrote scripts and directed short-form content strategy.",
+    description: "Wrote short-form scripts. SkillCapped, 500K+ subscribers.",
   },
   {
     name: "Carvertical",

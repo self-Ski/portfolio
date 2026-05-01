@@ -4,7 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import FadeIn from "./FadeIn";
 
-type Category = "All" | "Brand Work" | "AI-Native" | "WhipSkiMaroc" | "Motion Graphics & 3D" | "Long Form";
+type Category = "All" | "Brand Work" | "AI-Native" | "WhipSkiMaroc" | "Motion Graphics & 3D";
 
 interface WorkItem {
   title: string;
@@ -45,17 +45,7 @@ const categories: Category[] = [
   "AI-Native",
   "WhipSkiMaroc",
   "Motion Graphics & 3D",
-  "Long Form",
 ];
-
-const categoryColors: Record<Category, string> = {
-  "All": "",
-  "Brand Work": "bg-blue-500/20 border-blue-400/20 text-blue-200",
-  "AI-Native": "bg-purple-500/20 border-purple-400/20 text-purple-200",
-  "WhipSkiMaroc": "bg-emerald-500/20 border-emerald-400/20 text-emerald-200",
-  "Motion Graphics & 3D": "bg-amber-500/20 border-amber-400/20 text-amber-200",
-  "Long Form": "bg-rose-500/20 border-rose-400/20 text-rose-200",
-};
 
 const works: WorkItem[] = [
   // Row 1: Al Marssa (col1), Hanoverian (col2), Jumia (col3)
@@ -71,7 +61,7 @@ const works: WorkItem[] = [
     title: "Hanoverian Ad",
     categories: ["Brand Work"],
     context: "Short-form ad. Edited in DaVinci Resolve.",
-    thumbnail: "/thumbnails/haniverian.jpg",
+    thumbnail: "/thumbnails/hanoverian.jpg",
     videoUrl: "https://www.youtube.com/embed/KOd6Suw8liQ?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
   },
@@ -158,10 +148,9 @@ const works: WorkItem[] = [
     videoUrl: "https://www.youtube.com/embed/-6nBUsHj6Bg?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
   },
-  // Long Form
   {
     title: "Car Reveal Vlog",
-    categories: ["Long Form"],
+    categories: ["Brand Work"],
     context: "Edited for a 350K+ subscriber channel.",
     thumbnail: "/thumbnails/car-reveal-vlog.jpg",
     videoUrl: "https://www.youtube.com/embed/b0BC9QKJLx8?modestbranding=1&rel=0&controls=1&showinfo=0",

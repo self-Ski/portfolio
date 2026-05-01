@@ -18,11 +18,6 @@ const contactLinks = [
     value: "@WhipSkiMaroc",
     href: "https://instagram.com/whipskimaroc",
   },
-  {
-    label: "LinkedIn",
-    value: "Yahya Allaoui",
-    href: "https://www.linkedin.com/in/john-allaoui/",
-  },
 ];
 
 export default function Contact() {
