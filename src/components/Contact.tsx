@@ -30,30 +30,29 @@ export default function Contact() {
     <section id="contact" className="py-24 sm:py-32 px-6">
       <div className="max-w-3xl mx-auto text-center">
         <FadeIn>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">
-            Open to remote work worldwide
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-foreground">
+            Let's work together.
           </h2>
         </FadeIn>
 
         <FadeIn delay={0.1}>
-          <p className="mt-6 text-muted text-base sm:text-lg leading-relaxed max-w-xl mx-auto">
-            Available for creators, agencies, and brands. Short-form, long-form, motion graphics,
-            AI-augmented workflows. Based in Marrakech, working globally.
+          <p className="mt-6 text-lg text-muted font-medium max-w-xl mx-auto">
+            Available for creators, agencies, and brands. Short-form, long-form, motion graphics, and AI workflows. Based in Marrakech.
           </p>
         </FadeIn>
 
         <FadeIn delay={0.2}>
-          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 gap-4">
             {contactLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
                 target={link.href.startsWith("http") ? "_blank" : undefined}
                 rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                className="group flex items-center justify-between p-5 rounded-md border border-border hover:border-white/20 hover:bg-white/[0.03] transition-all duration-200"
+                className="flex items-center justify-between p-6 rounded-2xl bg-card border border-border hover:bg-card-hover transition-colors duration-300"
               >
-                <span className="text-xs uppercase tracking-widest text-muted">{link.label}</span>
-                <span className="text-sm font-medium text-white group-hover:text-accent transition-colors duration-200">
+                <span className="text-sm font-semibold text-muted">{link.label}</span>
+                <span className="text-[15px] font-medium text-foreground">
                   {link.value}
                 </span>
               </a>
@@ -63,21 +62,22 @@ export default function Contact() {
 
         {/* Big CTA */}
         <FadeIn delay={0.3}>
-          <div className="mt-14">
+          <div className="mt-16">
             <a
               href="mailto:yahyaallaoui5@gmail.com"
-              className="inline-block px-10 py-4 bg-white text-black text-sm font-semibold rounded-md hover:bg-white/90 transition-colors duration-200"
+              className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-background bg-foreground rounded-full hover:scale-[1.02] active:scale-95 transition-transform duration-300"
             >
-              Get in touch
+              Start a Project
             </a>
           </div>
         </FadeIn>
       </div>
 
       {/* Footer */}
-      <div className="mt-24 text-center">
-        <p className="text-xs text-muted/50">
-          &copy; 2026 Yahya Allaoui — Marrakech, Morocco
+      <div className="mt-32 text-center pb-8">
+        <div className="h-px w-full max-w-xs mx-auto bg-border mb-8" />
+        <p className="text-xs text-muted font-medium tracking-wide">
+          &copy; {new Date().getFullYear()} YAHYA ALLAOUI. ALL RIGHTS RESERVED.
         </p>
       </div>
     </section>

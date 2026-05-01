@@ -6,7 +6,8 @@
       "Bash(npx create-next-app@latest editor_portfolio --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-turbopack --use-npm --yes)",
       "Bash(mv /c/Users/Ultrapc/Documents/editor_portfolio/PROJECT_BRIEF.md /c/Users/Ultrapc/Documents/PROJECT_BRIEF_TEMP.md)",
       "Bash(npm install:*)",
-      "Bash(npx next:*)"
+      "Bash(npx next:*)",
+      "Bash(npx tsc:*)"
     ]
   }
 }

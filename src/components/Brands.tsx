@@ -15,20 +15,22 @@ export default function Brands() {
     <section id="brands" className="py-24 sm:py-32 px-6">
       <div className="max-w-5xl mx-auto">
         <FadeIn>
-          <p className="text-center text-xs uppercase tracking-[0.3em] text-muted mb-16">
-            Worked With
-          </p>
+          <div className="flex items-center justify-center mb-16">
+            <p className="text-center text-[10px] font-semibold uppercase tracking-[0.2em] text-muted">
+              Trusted By
+            </p>
+          </div>
         </FadeIn>
 
         <FadeIn delay={0.1}>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 sm:gap-12 items-center justify-items-center">
+          <div className="flex flex-wrap justify-center gap-x-12 gap-y-10 items-center">
             {brands.map((brand) => (
               <div
                 key={brand.name}
-                className="group flex items-center justify-center h-16 w-full"
+                className="group flex items-center justify-center h-12 transition-opacity duration-300 opacity-50 hover:opacity-100"
                 title={brand.name}
               >
-                <span className="text-sm sm:text-base font-semibold tracking-[0.2em] text-white/40 group-hover:text-white/90 transition-all duration-300 select-none">
+                <span className="text-sm sm:text-base font-bold tracking-[0.15em] text-foreground select-none cursor-default">
                   {brand.shortName}
                 </span>
               </div>
@@ -37,7 +39,7 @@ export default function Brands() {
         </FadeIn>
 
         {/* Divider */}
-        <div className="mt-24 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
+        <div className="mt-24 h-px bg-border/50 max-w-sm mx-auto" />
       </div>
     </section>
   );

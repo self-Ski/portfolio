@@ -22,21 +22,24 @@ export default function Skills() {
     <section id="skills" className="py-24 sm:py-32 px-6">
       <div className="max-w-5xl mx-auto">
         <FadeIn>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-center">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-center text-foreground">
             Skills & Tools
           </h2>
         </FadeIn>
 
-        <div className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-12 sm:gap-8">
+        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6">
           {skillGroups.map((group, i) => (
             <FadeIn key={group.title} delay={i * 0.1}>
-              <div className="text-center sm:text-left">
-                <h3 className="text-xs uppercase tracking-[0.25em] text-accent font-semibold mb-6">
+              <div className="bg-card border border-border rounded-[2rem] p-8 h-full transition-transform duration-500 hover:scale-[1.02]">
+                <h3 className="text-xs font-semibold uppercase tracking-widest text-muted mb-6">
                   {group.title}
                 </h3>
-                <ul className="space-y-3">
+                <ul className="space-y-4">
                   {group.items.map((item) => (
-                    <li key={item} className="text-sm sm:text-base text-muted">
+                    <li key={item} className="text-[15px] text-foreground font-medium flex items-center">
+                      <svg className="w-4 h-4 mr-3 text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
+                      </svg>
                       {item}
                     </li>
                   ))}
@@ -47,13 +50,15 @@ export default function Skills() {
         </div>
 
         {/* Languages */}
-        <FadeIn delay={0.3}>
-          <div className="mt-20 pt-8 border-t border-border text-center">
-            <p className="text-sm text-muted">
-              <span className="text-white font-medium">Languages: </span>
-              Arabic (native) &middot; English (fluent) &middot; French (fluent) &middot; Gulf
-              Arabic (professional)
-            </p>
+        <FadeIn delay={0.4}>
+          <div className="mt-12 flex justify-center">
+            <div className="inline-flex items-center gap-6 px-8 py-5 rounded-[2rem] bg-card border border-border">
+              <span className="text-xs font-semibold uppercase tracking-widest text-muted">Languages</span>
+              <div className="w-px h-5 bg-border" />
+              <p className="text-[15px] font-medium text-foreground">
+                Arabic (Native) <span className="text-muted mx-2">&bull;</span> English (Fluent) <span className="text-muted mx-2">&bull;</span> French (Fluent) <span className="text-muted mx-2">&bull;</span> Gulf Arabic (Pro)
+              </p>
+            </div>
           </div>
         </FadeIn>
       </div>
