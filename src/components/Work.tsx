@@ -115,9 +115,9 @@ const works: WorkItem[] = [
     vertical: true,
   },
   {
-    title: "AI-Native Sample — Higgsfield × ElevenLabs",
+    title: "AI-Native Sample — Higgsfield",
     categories: ["AI-Native"],
-    context: "Cinematic AI character generation. Made in 20 minutes — Higgsfield, ElevenLabs, DaVinci Resolve.",
+    context: "UGC-style AI character generation. Made in 10 minutes with Higgsfield.",
     thumbnail: "/thumbnails/ai-lifestyle.jpg",
     videoUrl: "https://www.youtube.com/embed/UUsMPv-Z4ac?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
