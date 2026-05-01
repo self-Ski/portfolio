@@ -65,7 +65,7 @@ export default function Contact() {
           <div className="mt-16">
             <a
               href="mailto:yahyaallaoui5@gmail.com"
-              className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-background bg-foreground rounded-full hover:scale-[1.02] active:scale-95 transition-transform duration-300"
+              className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-[#f5f5f7] bg-foreground rounded-full shadow-[0_8px_20px_rgba(0,0,0,0.12)] hover:scale-[1.02] active:scale-95 transition-all duration-300"
             >
               Start a Project
             </a>

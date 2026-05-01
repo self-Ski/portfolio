@@ -13,7 +13,7 @@ const brands = [
   {
     name: "Mayfair",
     shortName: "MAYFAIR",
-    description: "One of the biggest clothing brands in Qatar. Edited and color graded ad spots in DaVinci Resolve.",
+    description: "One of the biggest clothing brands in Qatar. Main editor — handle all their video content.",
   },
   {
     name: "KSTM Marketing Agency",
@@ -66,7 +66,7 @@ export default function Brands() {
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 8, scale: 0.96 }}
                       transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-                      className="absolute top-full mt-3 left-1/2 -translate-x-1/2 w-64 p-4 rounded-2xl bg-card/95 backdrop-blur-xl border border-border shadow-2xl z-50 pointer-events-none"
+                      className="absolute top-full mt-3 left-1/2 -translate-x-1/2 w-64 p-4 rounded-2xl bg-card backdrop-blur-xl border border-border shadow-2xl z-50 pointer-events-none hidden sm:block"
                     >
                       <p className="text-xs font-semibold text-foreground mb-1.5">{brand.name}</p>
                       <p className="text-[11px] leading-relaxed text-muted">{brand.description}</p>

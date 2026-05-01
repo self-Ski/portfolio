@@ -28,7 +28,7 @@ export default function Nav() {
       transition={{ duration: 0.8 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-[rgba(0,0,0,0.72)] backdrop-blur-[20px] border-b border-white/[0.08]"
+          ? "bg-[var(--color-glass)] backdrop-blur-[20px] border-b border-border/50"
           : "bg-transparent border-b border-transparent"
       }`}
     >
