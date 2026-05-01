@@ -43,7 +43,7 @@ const works: WorkItem[] = [
   {
     title: "Al Marssa Restaurant Ad",
     categories: ["Brand Work"],
-    context: "Restaurant advertising spot for Al Marssa, produced under KSTM.",
+    context: "Shot and edited for KSTM agency. Restaurant ad for Al Marssa.",
     thumbnail: "/thumbnails/al-marssa.jpg",
     videoUrl: "https://www.youtube.com/embed/vK85P3rGbMA?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
@@ -51,7 +51,7 @@ const works: WorkItem[] = [
   {
     title: "Hanoverian Ad",
     categories: ["Brand Work"],
-    context: "Ad spot produced for Hanoverian.",
+    context: "Short-form ad. Edited in DaVinci Resolve.",
     thumbnail: "/thumbnails/haniverian.jpg",
     videoUrl: "https://www.youtube.com/embed/KOd6Suw8liQ?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
@@ -59,7 +59,7 @@ const works: WorkItem[] = [
   {
     title: "Jumia Motion Graphics",
     categories: ["Motion Graphics & 3D"],
-    context: "Motion graphics showcase shared on LinkedIn.",
+    context: "Product animation for Jumia. Built in Fusion.",
     thumbnail: "/thumbnails/Jumia.jpg",
     videoUrl: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7434972409256009729?compact=1",
   },
@@ -67,39 +67,38 @@ const works: WorkItem[] = [
   {
     title: "Glovo Motion Graphics",
     categories: ["Motion Graphics & 3D"],
-    context: "Motion graphics showcase shared on LinkedIn.",
+    context: "Motion graphics for Glovo. 2D animation in Fusion.",
     thumbnail: "/thumbnails/glovo.jpg",
     videoUrl: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7412511103051759616?compact=1",
   },
   {
     title: "iPhone 20 Ultra Motion Graphics",
     categories: ["Motion Graphics & 3D"],
-    context: "Motion graphics showcase shared on LinkedIn.",
+    context: "3D product concept. Modeled and animated in Fusion.",
     thumbnail: "/thumbnails/iphone_20_ultra.jpg",
     videoUrl: "https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7373839948182917120?compact=1",
   },
   {
     title: "Garmin Qatar Campaign Reel",
     categories: ["Brand Work"],
-    context: "Edited for Garmin Qatar's official Instagram. Selected for paid Meta ad rotation.",
+    context: "Edited for Garmin Qatar's Instagram. Ran as a paid Meta ad.",
     thumbnail: "/thumbnails/garmin.jpg",
     videoUrl: "https://www.youtube.com/embed/ayTs9GSkH0U?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
   },
-  // Row 3: WhipSkiMaroc Viral (col1), SkillCapped (col2), Fully Generated AI (col3)
+  // Row 3: NaviGuide (col1), SkillCapped (col2), Fully Generated AI (col3)
   {
-    title: "WhipSkiMaroc Viral Reel",
-    categories: ["WhipSkiMaroc"],
-    context: "Peak reel reaching 5M+ views. Shot, edited, and published independently.",
-    views: "5M+ views",
-    thumbnail: "/thumbnails/whipski-viral.jpg",
-    videoUrl: "https://www.instagram.com/reel/DGAu4AGNfmX/embed",
+    title: "NaviGuide App Ad",
+    categories: ["Brand Work"],
+    context: "Short-form ad for NaviGuide. Edited in DaVinci Resolve.",
+    thumbnail: "/thumbnails/naviguide.jpg",
+    videoUrl: "https://www.youtube.com/embed/K2SV4qD4j4U?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
   },
   {
     title: "SkillCapped Script & Content Strategy",
     categories: ["Brand Work"],
-    context: "Wrote scripts, directed content strategy for SkillCapped's 500K+ subscriber channel.",
+    context: "Wrote the script. SkillCapped, 500K+ subscribers.",
     views: "200K+ views",
     thumbnail: "/thumbnails/skillcapped.jpg",
     videoUrl: "https://www.youtube.com/embed/2ohuCKrk_yM?modestbranding=1&rel=0&controls=1&showinfo=0",
@@ -108,7 +107,7 @@ const works: WorkItem[] = [
   {
     title: "Fully Generated with AI — No Real Person, No Edits",
     categories: ["AI-Native"],
-    context: "AI-generated video using Higgsfield. No real person — fully AI-generated.",
+    context: "Generated with Higgsfield. Zero real footage, zero edits.",
     thumbnail: "/thumbnails/ai-lifestyle.jpg",
     videoUrl: "https://www.youtube.com/embed/UUsMPv-Z4ac?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
@@ -117,7 +116,7 @@ const works: WorkItem[] = [
   {
     title: "WhipSkiMaroc Motion Graphics",
     categories: ["WhipSkiMaroc", "Motion Graphics & 3D"],
-    context: "Motion graphics content for WhipSkiMaroc YouTube channel.",
+    context: "Fusion animation for WhipSkiMaroc YouTube. 360K+ views.",
     views: "360K+ views",
     thumbnail: "/thumbnails/whipski-motion.jpg",
     videoUrl: "https://www.youtube.com/embed/X-l0LB6qY48?modestbranding=1&rel=0&controls=1&showinfo=0",
@@ -125,7 +124,7 @@ const works: WorkItem[] = [
   {
     title: "Carvertical Ad Spot",
     categories: ["Brand Work", "WhipSkiMaroc"],
-    context: "Short-form ad for Carvertical. Nearly 1M organic views.",
+    context: "Edited for Carvertical via WhipSkiMaroc. ~1M organic views.",
     views: "~1M views",
     thumbnail: "/thumbnails/carvertical.jpg",
     videoUrl: "https://www.instagram.com/reel/DKKD5zWImeO/embed",
@@ -134,7 +133,7 @@ const works: WorkItem[] = [
   {
     title: "Mayfair Ad",
     categories: ["Brand Work"],
-    context: "Campaign video for Mayfair. Full post-production and color grading.",
+    context: "Edited and color graded in DaVinci Resolve for Mayfair.",
     thumbnail: "/thumbnails/mayfair.jpg",
     videoUrl: "https://www.youtube.com/embed/-6nBUsHj6Bg?modestbranding=1&rel=0&controls=1&showinfo=0",
     vertical: true,
@@ -143,10 +142,19 @@ const works: WorkItem[] = [
   {
     title: "WhipSkiMaroc Short",
     categories: ["WhipSkiMaroc"],
-    context: "Original short-form content for WhipSkiMaroc channel.",
+    context: "Shot and edited for WhipSkiMaroc. 2.3M+ views.",
     views: "2.3M+ views",
     thumbnail: "/thumbnails/whipski-short.jpg",
     videoUrl: "https://www.youtube.com/embed/fHfJXEMEej8?modestbranding=1&rel=0&controls=1&showinfo=0",
+    vertical: true,
+  },
+  {
+    title: "WhipSkiMaroc Viral Reel",
+    categories: ["WhipSkiMaroc"],
+    context: "Shot, edited, published. 5M+ views organically.",
+    views: "5M+ views",
+    thumbnail: "/thumbnails/whipski-viral.jpg",
+    videoUrl: "https://www.instagram.com/reel/DGAu4AGNfmX/embed",
     vertical: true,
   },
 ];
@@ -176,7 +184,7 @@ export default function Work() {
             {categories.map((cat) => (
               <button
                 key={cat}
-                onClick={() => setActive(cat)}
+                onClick={() => { setActive(cat); setPlaying(new Set()); }}
                 className={`relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 ${
                   active === cat
                     ? "text-background"
@@ -285,31 +293,42 @@ export default function Work() {
                       />
                     </div>
                   )}
-                  {/* Category badges */}
-                  <div className="absolute top-5 left-5 z-20 flex flex-wrap gap-2">
-                    {item.categories.map((cat) => (
-                      <span key={cat} className={`px-3 py-1.5 backdrop-blur-[20px] bg-black/40 rounded-full text-[11px] font-medium tracking-wide text-white`}>
-                        {cat}
-                      </span>
-                    ))}
-                  </div>
+                  {/* Overlays (Fade out gracefully when video plays) */}
+                  <div className={`absolute inset-0 z-20 pointer-events-none transition-opacity duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${playing.has(item.title) ? 'opacity-0' : 'opacity-100'}`}>
+                    {/* Category badges */}
+                    <div className="absolute top-5 left-5 flex flex-wrap gap-2 pointer-events-auto">
+                      {item.categories.map((cat) => (
+                        <span key={cat} className={`px-3 py-1.5 backdrop-blur-[20px] bg-black/40 rounded-full text-[11px] font-medium tracking-wide text-white border border-white/10`}>
+                          {cat}
+                        </span>
+                      ))}
+                    </div>
 
-                  {/* Title + description overlay */}
-                  <div className="absolute inset-0 z-10 p-8 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end">
-                    <motion.div 
-                      initial={{ y: 10, opacity: 0 }} 
-                      whileInView={{ y: 0, opacity: 1 }} 
-                      transition={{ duration: 0.5, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-                      className="transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
-                    >
-                      <h3 className="text-2xl font-bold tracking-tight text-white mb-2">{item.title}</h3>
-                      {item.views && (
-                        <p className="inline-block px-3 py-1 bg-white/20 backdrop-blur-[20px] rounded-full text-xs font-semibold text-white mb-3">{item.views}</p>
-                      )}
-                      <p className="text-base text-white/80 leading-relaxed font-medium">
-                        {item.context}
-                      </p>
-                    </motion.div>
+                    {/* Views badge (Apple native style) */}
+                    {item.views && (
+                      <div className="absolute top-5 right-5 flex items-center gap-1.5 px-3 py-1.5 backdrop-blur-[20px] bg-black/40 rounded-full text-[11px] font-medium tracking-wide text-white border border-white/10 shadow-sm pointer-events-auto">
+                        <svg className="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                        {item.views}
+                      </div>
+                    )}
+
+                    {/* Title + description overlay */}
+                    <div className="absolute inset-0 p-8 flex flex-col justify-end bg-gradient-to-t from-black/80 via-black/10 to-transparent">
+                      <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]">
+                        <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-white">{item.title}</h3>
+                        
+                        <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]">
+                          <div className="overflow-hidden">
+                            <p className="pt-3 text-sm sm:text-base text-white/80 leading-relaxed font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-[50ms] ease-[cubic-bezier(0.16,1,0.3,1)]">
+                              {item.context}
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </motion.div>

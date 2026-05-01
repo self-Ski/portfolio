@@ -21,7 +21,7 @@ const contactLinks = [
   {
     label: "LinkedIn",
     value: "Yahya Allaoui",
-    href: "https://linkedin.com/in/yahyaallaoui",
+    href: "https://www.linkedin.com/in/john-allaoui/",
   },
 ];
 
@@ -37,7 +37,7 @@ export default function Contact() {
 
         <FadeIn delay={0.1}>
           <p className="mt-6 text-lg text-muted font-medium max-w-xl mx-auto">
-            Available for creators, agencies, and brands. Short-form, long-form, motion graphics, and AI workflows. Based in Marrakech.
+            Remote worldwide. DaVinci Resolve, Fusion, Higgsfield, Seedance 2.0. Short-form, long-form, motion graphics, AI video.
           </p>
         </FadeIn>
 

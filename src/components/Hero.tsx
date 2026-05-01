@@ -3,9 +3,9 @@
 import { motion } from "framer-motion";
 
 const stats = [
-  { value: "5M+", label: "peak reel views" },
-  { value: "130K+", label: "followers built" },
-  { value: "500K+", label: "subscribers reached" },
+  { value: "5M+", label: "views on a single reel" },
+  { value: "130K+", label: "followers on WhipSkiMaroc" },
+  { value: "500K+", label: "subs on SkillCapped" },
 ];
 
 export default function Hero() {
@@ -39,7 +39,7 @@ export default function Hero() {
           transition={{ duration: 1, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
           className="mt-4 text-base sm:text-lg text-muted/60 max-w-2xl mx-auto"
         >
-          Crafting short-form and long-form content for global brands and creators from Marrakech, Morocco.
+          Edited for Garmin Qatar, SkillCapped, Carvertical, and Mayfair. Built WhipSkiMaroc to 130K followers. Based in Marrakech, available worldwide.
         </motion.p>
 
         {/* CTAs */}
