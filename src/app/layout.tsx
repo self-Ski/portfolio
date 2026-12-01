@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Yahya Allaoui — Video Editor & AI Workflows",
+  metadataBase: new URL("https://yahyaallaoui.com"),
+  alternates: { canonical: "/" },
+  title: "Yahya Allaoui - Video Editor & Creative Producer",
   description:
-    "Freelance video editor based in Marrakech. Short-form, long-form, motion graphics, and AI-augmented workflows for creators and brands worldwide.",
+    "Video editor and creative producer based in Marrakech. Direct-response ads, VSLs, YouTube videos, and AI-assisted production. Recent work with Dealership Accelerator.",
   keywords: [
     "video editor",
     "freelance",
@@ -16,9 +18,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Yahya Allaoui" }],
   openGraph: {
-    title: "Yahya Allaoui — Video Editor & AI Workflows",
+    title: "Yahya Allaoui - Video Editor & Creative Producer",
     description:
-      "Freelance video editor based in Marrakech. Short-form, long-form, motion graphics, and AI-augmented workflows for creators and brands worldwide.",
+      "Video editor and creative producer based in Marrakech. Direct-response ads, VSLs, YouTube videos, and AI-assisted production. Recent work with Dealership Accelerator.",
     url: "https://yahyaallaoui.com",
     siteName: "Yahya Allaoui",
     locale: "en_US",
@@ -26,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yahya Allaoui — Video Editor & AI Workflows",
+    title: "Yahya Allaoui - Video Editor & Creative Producer",
     description:
-      "Freelance video editor based in Marrakech. Short-form, long-form, motion graphics, and AI-augmented workflows for creators and brands worldwide.",
+      "Video editor and creative producer based in Marrakech. Direct-response ads, VSLs, YouTube videos, and AI-assisted production. Recent work with Dealership Accelerator.",
   },
   robots: {
     index: true,

@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const links = [
   { label: "Work", href: "#work" },
-  { label: "Skills", href: "#skills" },
+  { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -23,20 +23,20 @@ export default function Nav() {
 
   return (
     <motion.nav
-      initial={{ opacity: 0 }}
+      initial={false}
       animate={{ opacity: 1 }}
       transition={{ duration: 0.8 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-[var(--color-glass)] backdrop-blur-[20px] border-b border-border/50"
-          : "bg-transparent border-b border-transparent"
+          ? "bg-[var(--color-glass)] backdrop-blur-[20px]"
+          : "bg-transparent"
       }`}
     >
       <div className="max-w-5xl mx-auto px-4 h-12 flex items-center justify-between">
         <a href="#" className="text-[17px] font-semibold tracking-tight text-foreground transition-opacity hover:opacity-80">
           Yahya Allaoui
         </a>
-        <div className="flex items-center gap-6 sm:gap-8">
+        <div className="flex items-center gap-3 sm:gap-8">
           {links.map((link) => (
             <a
               key={link.label}

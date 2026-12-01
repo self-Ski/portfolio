@@ -1,6 +1,27 @@
 # Yahya Allaoui — Portfolio Website
 
+## Current direction - December 1, 2026
+
+Latest page-flow correction: no standalone stats section. Keep 10x ROAS and $150K/month as compact figures within the DA experience block. Mention 130K+ followers in the WhipSkiMaroc sentence alongside that experience. Page order is introduction, featured videos, logos, experience with contextual results, two further video rows, skills, and contact.
+
+This update takes precedence over the original brief below.
+
+- Position: Video Editor & Creative Producer. Lead with direct-response ads, VSLs, YouTube editing, and AI-assisted production.
+- Recent experience: Dealership Accelerator, August 2026 onward, remote work for the US and Canadian markets. Work includes hook/body/CTA variations, VSLs, pre-proposal and thank-you videos, testimonials, captions, motion graphics, and separate audio deliveries.
+- Include one-on-one coaching received from Kevin Anson through Dealership Accelerator. Do not imply an endorsement or a client relationship with Kevin.
+- Keep existing verified organic audience metrics separate from paid-ad outcomes. No ROAS or conversion claims without supporting data.
+- The site's downloadable English CV is public/CV_Yahya_Allaoui_EN.pdf. It uses the owner's December 1 uploaded CV, with the added DA results: ads he helped produce achieved 10x ROAS, and his ad creatives had US,000 in monthly ad spend. Currency is assumed USD pending any correction. Preserve this PDF and filename; do not rebuild it from the older draft.
+- The owner's December 1 upload batch is integrated: nine unique Dealership Accelerator videos and five other brand videos. Duplicate identical links are included once. The DA cuts lead the top row, alongside NaviGuide, Hanoverian, Mayfair, Al Marssa, and Verena. Garmin starts the lower brand row, which also repeats three DA ads and Verena. All original work is retained. Do not invent case-study outcomes for individual videos.
+- Voice: first person, concrete tasks and examples, short sentences. Avoid generic creative-industry claims.
+- Current theme: dark throughout, requested by the owner. Charcoal page (#0e0e10), near-white foreground, muted gray copy, slightly lighter cards, and a dark logo strip (#151517). Keep buttons legible with dark text on light fills. The owner removed horizontal section divider lines.
+- Layout: compact name, description, and buttons; immediately followed by one sliding row of ads. Brands and latest experience follow, then two more sliding rows for creator/AI work and motion/longer edits. Results, skills, and contact follow those rows.
+- Work cards use native horizontal scrolling with opposite directions, pause controls, reduced-motion support, and click-to-open full videos. Existing public EditBay preview sources are reused for Garmin, Hanoverian, and NaviGuide; remaining pieces use existing posters until preview exports are available. All original 15 projects remain available. Edit project entries in src/data/work.ts.
+- Autoplay update: all 13 sliding project cards use muted looping previews (six MP4 sources and seven YouTube autoplay embeds). Rows start sliding automatically and continue on hover. Only visible players load. The two Instagram-only reels remain as full-video links below the rows because their original MP4s could not be retrieved; do not claim these two autoplay. Glovo is saved in public/previews/glovo.mp4; Jumia and iPhone use the existing public EditBay MP4s. Pause motion also pauses previews. The default is autoplay, with manual pause still available.
+- Latest upload and framing update supersedes the previous counts: 27 distinct autoplay projects across 31 placements, plus the two Instagram links. Preview iframes use each source's frame ratio to cover the card without player-side letterboxing; full players retain their original framing. The square DA ad is explicitly marked square. Al Marssa uses its existing EditBay MP4 for preview and full playback because its YouTube copy is marked blocked in Studio.
+
 ## Project Overview
+
+Latest owner correction: remove "Untouched leads - alternate cut" (JdDSmOcwcsc) everywhere. Keep the original "Untouched leads". The active DA set now has eight videos; other project placements stay in the same order.
 
 Personal portfolio website for **Yahya Allaoui**, a freelance video editor and AI developer based in Marrakech, Morocco. The site is the central hub recruiters and prospects land on after seeing his CV or cold pitch.
 

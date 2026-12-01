@@ -8,12 +8,12 @@ const skillGroups = [
     items: ["DaVinci Resolve Studio", "Fusion (2D / 3D Motion)", "Color Grading", "Sound Design"],
   },
   {
-    title: "AI Video",
-    items: ["Higgsfield", "Seedance 2.0", "Kling", "Veo"],
+    title: "Ads & Sales Videos",
+    items: ["Hook, body & CTA variations", "VSLs & sales page videos", "Testimonial edits", "Square & vertical versions"],
   },
   {
-    title: "AI Image",
-    items: ["GPT Image 2", "Nano Banana Pro", "Nano Banana 2"],
+    title: "AI & Team Workflow",
+    items: ["Higgsfield, Kling & Veo", "Claude & ChatGPT", "Frame.io review rounds", "Captions & separate audio exports"],
   },
 ];
 
@@ -52,9 +52,9 @@ export default function Skills() {
         {/* Languages */}
         <FadeIn delay={0.4}>
           <div className="mt-12 flex justify-center">
-            <div className="inline-flex items-center gap-6 px-8 py-5 rounded-[2rem] bg-card border border-border">
+            <div className="inline-flex flex-col sm:flex-row items-center gap-4 sm:gap-6 px-6 sm:px-8 py-5 text-center rounded-[2rem] bg-card border border-border">
               <span className="text-xs font-semibold uppercase tracking-widest text-muted">Languages</span>
-              <div className="w-px h-5 bg-border" />
+              <div className="hidden sm:block w-px h-5 bg-border" />
               <p className="text-[15px] font-medium text-foreground">
                 Arabic (Native) <span className="text-muted mx-2">&bull;</span> English (Fluent) <span className="text-muted mx-2">&bull;</span> French (Fluent) <span className="text-muted mx-2">&bull;</span> Gulf Arabic (Pro)
               </p>
